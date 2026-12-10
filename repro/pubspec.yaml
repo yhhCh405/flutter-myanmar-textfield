@@ -1,0 +1,11 @@
+name: myanmar_editing_repro
+publish_to: none
+environment:
+  sdk: ^3.11.0
+dependencies:
+  characters: ^1.4.1
+  flutter:
+    sdk: flutter
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
